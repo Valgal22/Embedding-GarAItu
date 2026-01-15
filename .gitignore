@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node-RED
+node-red/.node-red/
+node-red/data/
+
+# Audio outputs
+*.wav
+*.mp3
+out/
